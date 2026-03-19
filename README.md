@@ -1,16 +1,65 @@
 ## Hi there 👋
 
-<!--
-**lucifugous/lucifugous** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Rajeev Thapa
 
-Here are some ideas to get you started:
+Aspiring **Junior Penetration Tester** focused on practical offensive security skills.
+Currently building hands-on experience through labs, CTF challenges, and penetration testing training platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+* Transitioning into **Cybersecurity / Penetration Testing**
+* Currently studying **Practical Junior Penetration Tester (PJPT)**
+* Preparing for advanced certifications and real-world pentesting work
+* Interested in **Web Application Security, Privilege Escalation, and Active Directory attacks**
+
+---
+
+## Current Learning Path
+
+* Practical Junior Penetration Tester (PJPT)
+* Hack The Box Labs & CTFs
+* Active Directory exploitation
+* Web application testing
+
+---
+
+## Tools & Technologies
+
+* Kali Linux
+* Nmap
+* Burp Suite
+* Metasploit
+* Gobuster
+* Hydra
+* Wireshark
+* Linux & Bash
+
+---
+
+## Practice Platforms
+
+* Hack The Box
+* TryHackMe
+* TCM Security Labs
+
+---
+
+## Goals
+
+* Gain strong hands-on penetration testing skills
+* Complete advanced pentesting certifications
+* Contribute to cybersecurity projects and research
+
+---
+
+## Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/rajeev-thapa-32a680337
+GitHub: https://github.com/lucifugous
+
+---
+
+*Always learning. Always hacking ethically.*
+
